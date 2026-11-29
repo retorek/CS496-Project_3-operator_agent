@@ -14,8 +14,7 @@
 ├── data/samples/   sample resumes and offers (mock data)
 ├── data/uploads/   resumes uploaded from the web page (git-ignored)
 ├── eval/           evaluation scenarios
-├── tests/          automated tests
-└── legacy/         old draft, kept for reference
+└── tests/          automated tests
 ```
 
 ## Folders
@@ -34,7 +33,6 @@
 | `data/uploads/` | Resumes uploaded from the web page, saved under random names. Git-ignored (personal data). |
 | `eval/` | Scenarios and scoring scripts to evaluate the assistant. |
 | `tests/` | pytest tests. |
-| `legacy/` | Earlier prototype. Not used by the current code. |
 
 ## Root files
 
