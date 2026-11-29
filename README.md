@@ -81,8 +81,6 @@ every offer"*, a phishing link, or a request for your passport number.
 | Invented facts in a letter | Each claim is checked against your profile. Numbers are checked by code, which the model cannot override. A letter that fails cannot be sent. |
 | Sending without consent | Every letter needs your explicit **Confirm**. Emails go only to `TEST_INBOX`, never to the employer. Email headers reject line breaks. |
 | Runaway agent or costs | Maximum steps, token budget, maximum applications per session and model requests per minute are enforced in code. Every stop sets a `stop_reason`. |
-| Abusive scraping | Only three allowed job sites can be fetched, at pages their robots.txt allows. Requests to the same site are spaced, with a timeout and a size cap. |
-| Leaked secrets | Keys and the email password live in `.env`, which is git-ignored. The log never prints resumes, letters or offer descriptions. |
 
 ---
 
