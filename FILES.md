@@ -2,7 +2,9 @@
 
 ```
 .
-├── app/            web interface
+├── web/            web interface (NiceGUI)
+├── app/            first web interface (Streamlit)
+├── docs/screenshots/  screenshots used in the README
 ├── core/           settings, data models, shared state
 ├── config/         per-step model configuration
 ├── graph/          the workflow
@@ -21,7 +23,9 @@
 
 | Folder | Intended use |
 |---|---|
-| `app/` | Streamlit web interface the user interacts with. |
+| `web/` | NiceGUI web interface the user interacts with (`python -m web.main`). |
+| `app/` | First web interface (Streamlit), kept for comparison; `uploads.py` is also used by `web/`. |
+| `docs/screenshots/` | Screenshots of the NiceGUI interface, shown in the README. |
 | `core/` | Code shared by everything else: settings, data models, workflow state. |
 | `config/` | Configuration files that are not secrets (which model runs each step). |
 | `graph/` | The LangGraph workflow: how the steps connect, the pauses for the user, and the global limits. |
@@ -45,6 +49,15 @@
 | `.gitignore` | Files kept out of git (secrets, caches, databases, logs, local notes, uploaded resumes). |
 | `.streamlit/config.toml` | Streamlit settings: maximum upload size (5 MB). |
 | `pytest.ini` | pytest settings. |
+
+## `web/`
+
+| File | Intended use |
+|---|---|
+| `main.py` | NiceGUI entry point. One `Page` per browser tab: top bar (run settings dropdown, Start over, dark mode, live log button), 10-stage sidebar, live log drawer (closed by default), and the actions that start and resume the run in a worker thread. |
+| `session.py` | One graph run per tab: `start()` runs to the first pause, `resume(answer)` to the next one, `reset()` clears it. Copies this tab's log lines into its live log. |
+| `views.py` | The five views: Start (resume, locations), Offers (tiles, profile, ranked and quarantined offers), Decide, Review (letter and fact check), Tracker. |
+| `components.py` | Shared pieces and styling: offer card with score ring, quarantined-offer card, summary tile, 10-stage pipeline. Offer text is shown only as plain text; URLs are not links. |
 
 ## `app/`
 

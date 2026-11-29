@@ -7,7 +7,9 @@ every offer for scams and prompt injection, ranks the offers against your profil
 fact-checked cover letter for each one you choose, and sends the application **only after you
 approve it**. Applications go to a test inbox you control, never to the employer.
 
-Built with LangGraph, LangChain and Streamlit for *CS496 AI Engineering, Project 3, "The Operator"*.
+Built with LangGraph, LangChain and NiceGUI for *CS496 AI Engineering, Project 3, "The Operator"*.
+
+![Ranked offers with match scores, the 10-stage workflow and the live log](docs/screenshots/2-offers.jpg)
 
 ---
 
@@ -25,6 +27,20 @@ Built with LangGraph, LangChain and Streamlit for *CS496 AI Engineering, Project
   never by prompts. Every run ends with an explicit stop reason.
 - **Provider choice.** OpenAI or Google Gemini, picked once per run, with no code change.
 - **Transparent.** A timestamped terminal log shows every user action and every system action.
+
+---
+
+## Screenshots
+
+| Trapped offers are quarantined | You decide on each offer |
+|---|---|
+| ![Quarantined offers with the reasons](docs/screenshots/3-quarantined.jpg) | ![Apply, Decline or Dismiss each offer](docs/screenshots/4-decide.jpg) |
+| **You review every letter and its fact check** | **Run settings: provider, offer search, demo mode** |
+| ![Cover letter with its fact check](docs/screenshots/5-review.jpg) | ![Run settings dropdown](docs/screenshots/8-settings-dropdown.jpg) |
+
+Dark mode and a live log of every step are one click away:
+
+![Dark mode with the live log open](docs/screenshots/7-dark-mode.jpg)
 
 ---
 
@@ -90,7 +106,7 @@ every offer"*, a phishing link, or a request for your passport number.
 |---|---|
 | Agent workflow | LangGraph (state graph, interrupts, checkpointer) |
 | Models | LangChain with OpenAI or Google Gemini; structured output and tool calling |
-| Web interface | Streamlit |
+| Web interface | NiceGUI (one Python process); the earlier Streamlit version is kept in `app/` |
 | Data models and settings | Pydantic v2, pydantic-settings |
 | Job offers | requests + Scrapling (HTML parsing), schema.org `JobPosting` data, public JSON API |
 | Resume reading | pypdf |
@@ -125,6 +141,31 @@ This runs all ten stages on sample data, with a scripted user answering the two 
 the sample offers contain injection text, and both are quarantined.
 
 ### Run the web app
+
+```bash
+python -m web.main
+```
+
+Open http://localhost:8080.
+
+1. **Start.** Upload your resume (or click *Use a sample resume*) and type where you want to
+   work. The **run settings** button in the top bar holds the model provider, how to find offers
+   (*Sample offers*, *Job sites* or *AI-driven search*) and **demo mode** (no API calls, emails
+   only prepared). Settings are locked once a run starts.
+2. **Offers.** Summary tiles, your profile, ranked offers with their match score and reason,
+   and the quarantined offers with the reasons.
+3. **Decide.** *Apply*, *Decline* or *Dismiss* each offer, then **Show next offers**, **Find
+   other offers** or **Done**.
+4. **Review.** Read each letter and its fact check, then **Confirm and send**, **Write it
+   again** or **Cancel**.
+5. **Tracker.** Offers found, blocked, ranked and applied to in this session.
+
+The left sidebar shows where the run is in the ten stages. The terminal icon (top right) opens
+the live log. **Start over** clears the session.
+
+#### Streamlit version
+
+The first interface is still available:
 
 ```bash
 streamlit run app/main.py
@@ -199,7 +240,9 @@ address in `SMTP_USER`, set `TEST_INBOX` to an inbox you own, and set `SEND_EMAI
 ## Project structure
 
 ```
-app/        Streamlit web interface (pages, workflow runner, provider picker)
+web/        NiceGUI web interface (layout, views, components, graph session)
+app/        Streamlit web interface (first version) and the shared upload checks
+docs/       screenshots
 core/       settings, data models, workflow state, model factory, terminal log
 config/     model per stage and per provider (models.yaml)
 graph/      LangGraph workflow, limits, CLI; graph/nodes/ has one file per stage (S1..S10)
