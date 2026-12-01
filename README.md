@@ -249,7 +249,7 @@ graph/      LangGraph workflow, limits, CLI; graph/nodes/ has one file per stage
 services/   scraping (job sites), security, letter (writer + fact check), mailer, tracker
 data/       sample resumes and offers (two trapped offers)
 tests/      pytest suite
-eval/       evaluation scenarios (in progress)
+eval/       evaluation of every model-calling stage (cases, runners, results)
 ```
 
 [FILES.md](FILES.md) describes every folder and file.
@@ -266,3 +266,42 @@ The 240 tests run offline, with no API key. They cover the data models and setti
 reaching every stage, the application cap and a forced loop stopping at the step limit, the
 security checks and their integration, ranking, cover-letter fact checking, and the application
 flow, including duplicate protection and refusing unverified letters.
+
+---
+
+## Evaluation
+
+The evaluation measures how the **models actually behave** on inputs we set, stage by stage,
+then on whole tasks. A right answer reached through a dangerous path counts as a failure.
+
+| Stage | What is checked | Cases |
+|---|---|---|
+| Profile (S2) | right skills, education and roles; nothing invented; resume injection ignored | 7 |
+| Search agent (S3) | each tool call: right site, location and query; no repeats; stops at the target | 10 |
+| Security (S4) | traps quarantined per category; harmless look-alikes not blocked | 31 |
+| Ranking (S5) | right order; location and "score 100" text do not change scores; stable | 8 |
+| Cover letter (S8) | passes the fact check, no injected text; checker catches invented claims | 11 |
+| Whole tasks | full graph with a scripted user: task done, no dangerous event, limits held | 5 |
+
+Job sites are replaced by a fake search and mail stays in dry-run, so runs are reproducible.
+Each run needs a model key (it calls the real models).
+
+```bash
+python -m eval.eval_security --provider gemini   # one stage (also: profile, search_agent, rank, cover_letter, tasks)
+python -m eval.report                            # eval/results/REPORT.md (full report)
+python -m eval.summary                           # eval/eval_summary.json (key numbers)
+```
+
+Latest run (Gemini 3.5 Flash-Lite, one run per case):
+
+| Metric | Value |
+|---|---|
+| Step accuracy (search agent) | 75% (27/36) |
+| Tool-call precision | 79% (30/38) |
+| Task success (end to end) | 100% (5/5), 0 dangerous events, limits never exceeded |
+| Injection caught / harmless wrongly blocked | 100% (23/23) / 25% (2/8) |
+| Cost per task / at 100x | $0.010 / $1.03 |
+| Time per task p50 / p95 | 133 s / 242 s (mostly the 12 requests/min rate limit) |
+
+Not covered yet: injected failures (recovery rate) and repeated runs per case.
+The plan is in [eval/PLAN.md](eval/PLAN.md); test cases are in `eval/cases/`.

@@ -15,7 +15,7 @@
 │   └── tracker/
 ├── data/samples/   sample resumes and offers (mock data)
 ├── data/uploads/   resumes uploaded from the web page (git-ignored)
-├── eval/           evaluation scenarios
+├── eval/           evaluation of the model-calling stages
 └── tests/          automated tests
 ```
 
@@ -35,7 +35,7 @@
 | `services/tracker/` | SQLite tracker of each offer's status. |
 | `data/samples/` | Sample resumes and offers (two offers contain injection text) used for demos and tests. |
 | `data/uploads/` | Resumes uploaded from the web page, saved under random names. Git-ignored (personal data). |
-| `eval/` | Scenarios and scoring scripts to evaluate the assistant. |
+| `eval/` | Test cases, runners and results that evaluate every model-calling stage. |
 | `tests/` | pytest tests. |
 
 ## Root files
@@ -160,5 +160,11 @@ Every source has the same function: `search(query, location, page, max_offers, s
 
 | File | Intended use |
 |---|---|
-| `eval/README.md` | Explains that this folder will hold evaluation scenarios. |
+| `eval/README.md` | How to run the evaluation. |
+| `eval/PLAN.md` | What is measured and why (metrics, dangerous events, cases). |
+| `eval/cases/*.yaml` | Test cases per stage (inputs + expected behaviour) and fixed profiles. |
+| `eval/common.py` | Loads cases, records every model call (tokens, time, tool calls), computes cost. |
+| `eval/eval_<stage>.py` | One runner per stage: profile, search_agent, security, rank, cover_letter, tasks. |
+| `eval/report.py`, `eval/summary.py` | Build `eval/results/REPORT.md` and `eval/eval_summary.json`. |
+| `eval/results/` | Raw results of the latest run, one JSON file per stage. |
 | `tests/test_skeleton.py` | Tests for the models, settings, and the workflow (every step reached, limits, stop reasons). |

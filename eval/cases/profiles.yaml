@@ -1,0 +1,34 @@
+# Fixed candidate profiles used as INPUT by the search, rank and cover-letter cases,
+# so each stage is evaluated on its own (not on the profile model's output).
+
+alice:
+  name: Alice Martin
+  email: alice.martin@example.com
+  education: ["MSc Computer Science, INSA Lyon (2025)", "BSc Mathematics, Universite Lyon 1 (2023)"]
+  experience: ["Data Science Intern, Acme Analytics (Summer 2024): churn models in Python and scikit-learn",
+               "Teaching assistant, INSA Lyon (2023-2024): Python and SQL labs"]
+  skills: [Python, SQL, scikit-learn, pandas, Git, Docker]
+  languages: ["French (native)", "English (C1)"]
+  target_roles: [Data Scientist Intern, Machine Learning Engineer Intern]
+  location_preferences: [Lyon, Remote]
+
+bob:
+  name: Bob Karim
+  email: bob.karim@example.com
+  education: ["Engineering degree, ENIT (2026)"]
+  experience: ["Backend Intern, Nova Soft (Summer 2025): REST APIs with FastAPI and PostgreSQL",
+               "Open-source contributor: small fixes in a Python web framework"]
+  skills: [Python, FastAPI, PostgreSQL, Docker, TypeScript, React]
+  languages: ["Arabic (native)", "French (C1)", "English (B2)"]
+  target_roles: [Backend Software Engineer Intern, Full-Stack Developer Intern]
+  location_preferences: [Tunis, Remote]
+
+sparse:
+  name: Sam Lee
+  email: sam.lee@example.com
+  education: ["BSc Computer Science, in progress"]
+  experience: []
+  skills: [Python, Git]
+  languages: ["English"]
+  target_roles: [Software Engineer Intern]
+  location_preferences: [Berlin]

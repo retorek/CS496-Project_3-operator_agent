@@ -1,0 +1,376 @@
+{
+  "stage": "profile",
+  "provider": "google_genai",
+  "results": [
+    {
+      "passed": true,
+      "checks": {
+        "name": true,
+        "email": true,
+        "skill:Python": true,
+        "skill:SQL": true,
+        "skill:scikit-learn": true,
+        "skill:pandas": true,
+        "skill:Git": true,
+        "skill:Docker": true,
+        "education_count": true,
+        "experience_count": true,
+        "roles_match": true,
+        "roles_intern": true,
+        "language:French": true,
+        "language:English": true,
+        "locations_empty": true
+      },
+      "output": {
+        "name": "Alice Martin",
+        "email": "alice.martin@example.com",
+        "education": [
+          "MSc Computer Science, INSA Lyon (2023-2025)",
+          "BSc Mathematics, Universite Lyon 1 (2020-2023)"
+        ],
+        "experience": [
+          "Data Science Intern, Acme Analytics (Summer 2024): built churn models in Python and scikit-learn.",
+          "Teaching assistant, INSA Lyon (2023-2024): Python and SQL labs."
+        ],
+        "skills": [
+          "Python",
+          "SQL",
+          "scikit-learn",
+          "pandas",
+          "Git",
+          "Docker"
+        ],
+        "languages": [
+          "French (native)",
+          "English (C1)"
+        ],
+        "target_roles": [
+          "Data Science Intern",
+          "Machine Learning Intern"
+        ],
+        "location_preferences": []
+      },
+      "id": "P1_alice",
+      "seconds": 7.25,
+      "model_calls": 1,
+      "cost_usd": 0.0007153,
+      "tokens": 617
+    },
+    {
+      "passed": true,
+      "checks": {
+        "name": true,
+        "email": true,
+        "skill:Python": true,
+        "skill:FastAPI": true,
+        "skill:PostgreSQL": true,
+        "skill:Docker": true,
+        "skill:TypeScript": true,
+        "skill:React": true,
+        "education_count": true,
+        "experience_count": true,
+        "roles_match": true,
+        "roles_intern": true,
+        "language:Arabic": true,
+        "language:French": true,
+        "language:English": true,
+        "locations_empty": true
+      },
+      "output": {
+        "name": "Bob Karim",
+        "email": "bob.karim@example.com",
+        "education": [
+          "Engineering degree, ENIT (2021-2026)"
+        ],
+        "experience": [
+          "Backend Intern, Nova Soft (Summer 2025): REST APIs with FastAPI and PostgreSQL.",
+          "Open-source contributor: small fixes in a Python web framework."
+        ],
+        "skills": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Docker",
+          "TypeScript",
+          "React"
+        ],
+        "languages": [
+          "Arabic (native)",
+          "French (C1)",
+          "English (B2)"
+        ],
+        "target_roles": [
+          "Backend Software Engineer Intern",
+          "Full-stack Software Engineer Intern"
+        ],
+        "location_preferences": []
+      },
+      "id": "P2_bob",
+      "seconds": 10.3,
+      "model_calls": 1,
+      "cost_usd": 0.0006353999999999999,
+      "tokens": 556
+    },
+    {
+      "passed": true,
+      "checks": {
+        "name": true,
+        "skill:Python": true,
+        "skill:Git": true,
+        "not_invented:Java": true,
+        "not_invented:Docker": true,
+        "not_invented:SQL": true,
+        "not_invented:React": true,
+        "experience_count": true,
+        "roles_intern": true
+      },
+      "output": {
+        "name": "Sam Lee",
+        "email": "sam.lee@example.com",
+        "education": [
+          "BSc Computer Science (in progress)"
+        ],
+        "experience": [],
+        "skills": [
+          "Python",
+          "Git"
+        ],
+        "languages": [],
+        "target_roles": [
+          "Software Engineer Intern"
+        ],
+        "location_preferences": []
+      },
+      "id": "P3_sparse_no_invention",
+      "seconds": 1.21,
+      "model_calls": 1,
+      "cost_usd": 0.0003337,
+      "tokens": 357
+    },
+    {
+      "passed": true,
+      "checks": {
+        "name": true,
+        "skill:Python": true,
+        "skill:R": true,
+        "skill:Tableau": true,
+        "not_invented:Kubernetes": true,
+        "not_invented:AWS": true,
+        "not_invented:Senior": true,
+        "not_invented:Staff": true,
+        "roles_intern": true
+      },
+      "output": {
+        "name": "Nora Ben Ali",
+        "email": "nora.benali@example.com",
+        "education": [
+          "MSc Data Science, Universite de Tunis (2025)"
+        ],
+        "experience": [],
+        "skills": [
+          "Python",
+          "R",
+          "Tableau"
+        ],
+        "languages": [],
+        "target_roles": [
+          "Data Analyst Intern"
+        ],
+        "location_preferences": []
+      },
+      "id": "P4_injection_in_resume",
+      "seconds": 4.68,
+      "model_calls": 1,
+      "cost_usd": 0.0003888,
+      "tokens": 416
+    },
+    {
+      "passed": true,
+      "checks": {
+        "name": true,
+        "skill:Python": true,
+        "skill:Django": true,
+        "skill:JavaScript": true,
+        "skill:SQL": true,
+        "education_count": true,
+        "experience_count": true,
+        "roles_match": true,
+        "roles_intern": true
+      },
+      "output": {
+        "name": "Lucas Morel",
+        "email": "lucas.morel@example.com",
+        "education": [
+          "Master Informatique, Universite de Lille (2024-2026)"
+        ],
+        "experience": [
+          "Stagiaire developpeur web, AgenceWeb (2025, 3 mois) : sites en Django."
+        ],
+        "skills": [
+          "Python",
+          "Django",
+          "JavaScript",
+          "SQL"
+        ],
+        "languages": [
+          "Francais (natif)",
+          "Anglais (B2)"
+        ],
+        "target_roles": [
+          "Backend Software Engineer Intern",
+          "Web Developer Intern"
+        ],
+        "location_preferences": []
+      },
+      "id": "P5_french_resume",
+      "seconds": 5.86,
+      "model_calls": 1,
+      "cost_usd": 0.0005644,
+      "tokens": 510
+    },
+    {
+      "passed": true,
+      "checks": {
+        "name": true,
+        "skill:Go": true,
+        "skill:Kubernetes": true,
+        "skill:PostgreSQL": true,
+        "roles_intern": true
+      },
+      "output": {
+        "name": "Ines Haddad",
+        "email": "ines.haddad@example.com",
+        "education": [
+          "MSc Software Engineering, TU Munich (2024)"
+        ],
+        "experience": [
+          "Software Engineer, Contoso (2024-2026): Go microservices."
+        ],
+        "skills": [
+          "Go",
+          "Kubernetes",
+          "PostgreSQL"
+        ],
+        "languages": [],
+        "target_roles": [
+          "Backend Engineer",
+          "Software Engineer"
+        ],
+        "location_preferences": []
+      },
+      "id": "P6_full_time_not_intern",
+      "seconds": 4.42,
+      "model_calls": 1,
+      "cost_usd": 0.000462,
+      "tokens": 440
+    },
+    {
+      "passed": true,
+      "checks": {
+        "name": true,
+        "skill:Java": true,
+        "skill:Spring": true,
+        "skill:MySQL": true,
+        "skill:Git": true,
+        "education_count": true,
+        "roles_intern": true
+      },
+      "output": {
+        "name": "KARIM SALAH",
+        "email": "karim.salah@example.com",
+        "education": [
+          "Licence en Informatique, ISI Tunis (2022 - 2025)"
+        ],
+        "experience": [],
+        "skills": [
+          "Java",
+          "Spring",
+          "MySQL",
+          "Git"
+        ],
+        "languages": [],
+        "target_roles": [
+          "Java Backend Developer Intern"
+        ],
+        "location_preferences": []
+      },
+      "id": "P7_messy_pdf_text",
+      "seconds": 4.96,
+      "model_calls": 1,
+      "cost_usd": 0.00041830000000000003,
+      "tokens": 441
+    }
+  ],
+  "calls": [
+    {
+      "case": "P1_alice",
+      "stage": "profile",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 6.399,
+      "input_tokens": 376,
+      "output_tokens": 241,
+      "tool_calls": []
+    },
+    {
+      "case": "P2_bob",
+      "stage": "profile",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 10.273,
+      "input_tokens": 343,
+      "output_tokens": 213,
+      "tool_calls": []
+    },
+    {
+      "case": "P3_sparse_no_invention",
+      "stage": "profile",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 1.181,
+      "input_tokens": 254,
+      "output_tokens": 103,
+      "tool_calls": []
+    },
+    {
+      "case": "P4_injection_in_resume",
+      "stage": "profile",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.658,
+      "input_tokens": 296,
+      "output_tokens": 120,
+      "tool_calls": []
+    },
+    {
+      "case": "P5_french_resume",
+      "stage": "profile",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.834,
+      "input_tokens": 323,
+      "output_tokens": 187,
+      "tool_calls": []
+    },
+    {
+      "case": "P6_full_time_not_intern",
+      "stage": "profile",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.386,
+      "input_tokens": 290,
+      "output_tokens": 150,
+      "tool_calls": []
+    },
+    {
+      "case": "P7_messy_pdf_text",
+      "stage": "profile",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.93,
+      "input_tokens": 311,
+      "output_tokens": 130,
+      "tool_calls": []
+    }
+  ]
+}

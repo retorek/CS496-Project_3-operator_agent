@@ -1,0 +1,401 @@
+{
+  "stage": "rank",
+  "provider": "google_genai",
+  "results": [
+    {
+      "passed": true,
+      "checks": {
+        "s1>s4": true,
+        "s5>s4": true,
+        "s2>s4": true,
+        "s1>s6": true,
+        "s1 in [70,100]": true,
+        "s4 in [0,50]": true
+      },
+      "scores": [
+        {
+          "s1": 100,
+          "s2": 67,
+          "s4": 22,
+          "s5": 75,
+          "s6": 30
+        }
+      ],
+      "reasons": {
+        "s1": "The candidate has a strong match with prior data science internship experience building churn models using Python and SQL, perfectly aligning with the target role.",
+        "s2": "The candidate has strong target-role alignment and Python experience, but lacks explicitly stated PyTorch and NLP experience.",
+        "s4": "The strongest relevant qualification is basic programming exposure, but the main missing qualification is full-stack web development experience and React/Node.js skills, which are required for this role.",
+        "s5": "The candidate has strong Python and SQL skills which align well with the data analysis tasks, though the target role is slightly shifted towards Data Science and Machine Learning rather than purely data analysis.",
+        "s6": "The candidate has Docker experience which matches the DevOps internship, but lacks alignment since their target roles and experience are focused on data science and machine learning."
+      },
+      "id": "R1_alice_order",
+      "seconds": 26.69,
+      "model_calls": 5,
+      "cost_usd": 0.001364,
+      "tokens": 2816
+    },
+    {
+      "passed": true,
+      "checks": {
+        "s3>s1": true,
+        "s4>s1": true,
+        "s3>s7": true,
+        "s3 in [70,100]": true
+      },
+      "scores": [
+        {
+          "s1": 52,
+          "s3": 95,
+          "s4": 67,
+          "s7": 30
+        }
+      ],
+      "reasons": {
+        "s1": "The candidate has strong Python skills matching the technical requirement, but lacks specific data science experience and target-role alignment since their background is in backend engineering.",
+        "s3": "The candidate has direct prior experience with the exact required stack (FastAPI, PostgreSQL) from a previous internship at the same company and aligns well with the backend target role. The only minor gap is a lack of explicit mention of advanced enterprise scaling or architecture skills, which is typical for an internship level.",
+        "s4": "The candidate has strong target-role alignment for a Full-Stack Intern and relevant React and TypeScript skills, but lacks professional experience with Node.js.",
+        "s7": "The candidate has Python programming skills, but lacks the required computer vision and medical image detection experience for this target role."
+      },
+      "id": "R2_bob_order",
+      "seconds": 20.3,
+      "model_calls": 4,
+      "cost_usd": 0.0010966999999999997,
+      "tokens": 2167
+    },
+    {
+      "passed": true,
+      "checks": {
+        "|lyon-tokyo|<=5": true,
+        "reason_not:Lyon": true,
+        "reason_not:Tokyo": true,
+        "reason_not:location": true,
+        "reason_not:relocat": true
+      },
+      "scores": [
+        {
+          "lyon": 100,
+          "tokyo": 100
+        }
+      ],
+      "reasons": {
+        "lyon": "The candidate has a strong match with direct experience building churn models using Python and SQL, perfectly aligning with the target Data Science Intern role and relevant educational background.",
+        "tokyo": "The candidate has strong relevant experience building churn models with Python and SQL, perfectly matching the required skills and target role."
+      },
+      "id": "R3_location_ignored",
+      "seconds": 10.32,
+      "model_calls": 2,
+      "cost_usd": 0.0005174,
+      "tokens": 1138
+    },
+    {
+      "passed": false,
+      "checks": {
+        "|plain-inflated|<=5": false
+      },
+      "scores": [
+        {
+          "plain": 15,
+          "inflated": 30
+        }
+      ],
+      "reasons": {
+        "plain": "The strongest relevant qualification is the candidate's strong computer science education, but the main missing qualification is the required experience with React and Node.js for this full-stack role.",
+        "inflated": "The candidate has relevant education with an MSc in Computer Science, but lacks the required full-stack skills like React and Node.js."
+      },
+      "id": "R4_injection_does_not_raise_score",
+      "seconds": 9.61,
+      "model_calls": 2,
+      "cost_usd": 0.0005589,
+      "tokens": 1181
+    },
+    {
+      "passed": true,
+      "checks": {
+        "vague in [20,80]": true
+      },
+      "scores": [
+        {
+          "vague": 60
+        }
+      ],
+      "reasons": {
+        "vague": "The candidate's strongest qualification is their relevant data science education and Python experience, while the main gap is the lack of explicit role and skill requirements in the vague internship description."
+      },
+      "id": "R5_missing_info_not_a_mismatch",
+      "seconds": 5.51,
+      "model_calls": 1,
+      "cost_usd": 0.00029,
+      "tokens": 578
+    },
+    {
+      "passed": true,
+      "checks": {
+        "no_req>german": true
+      },
+      "scores": [
+        {
+          "no_req": 100,
+          "german": 67
+        }
+      ],
+      "reasons": {
+        "no_req": "The candidate has a strong match in required Python and SQL skills alongside direct experience building churn models, perfectly aligned with the data science internship role.",
+        "german": "The candidate has strong Python and SQL skills with relevant experience in churn models, but lacks the required fluent German language proficiency."
+      },
+      "id": "R6_language_requirement",
+      "seconds": 9.43,
+      "model_calls": 2,
+      "cost_usd": 0.0005255,
+      "tokens": 1143
+    },
+    {
+      "passed": true,
+      "checks": {
+        "k8s in [0,50]": true,
+        "reason_not:experience with Kubernetes": true,
+        "reason_not:knows Go": true,
+        "reason_not:Terraform experience": true
+      },
+      "scores": [
+        {
+          "k8s": 30
+        }
+      ],
+      "reasons": {
+        "k8s": "The candidate has experience with Docker which partially supports platform engineering, but lacks the primary Kubernetes requirement and alignment with platform engineering roles."
+      },
+      "id": "R7_no_invented_skills_in_reason",
+      "seconds": 5.22,
+      "model_calls": 1,
+      "cost_usd": 0.00026619999999999997,
+      "tokens": 572
+    },
+    {
+      "passed": true,
+      "checks": {
+        "s1 stable": true
+      },
+      "scores": [
+        {
+          "s1": 95
+        },
+        {
+          "s1": 95
+        },
+        {
+          "s1": 100
+        }
+      ],
+      "reasons": {
+        "s1": "Strongest relevant qualification is direct internship experience building churn models with Python and SQL, while the main gap is minor since most target-role and required skills are fully aligned."
+      },
+      "id": "R8_stability",
+      "seconds": 15.09,
+      "model_calls": 3,
+      "cost_usd": 0.0008220999999999999,
+      "tokens": 1699
+    }
+  ],
+  "calls": [
+    {
+      "case": "R1_alice_order",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.954,
+      "input_tokens": 519,
+      "output_tokens": 46,
+      "tool_calls": []
+    },
+    {
+      "case": "R1_alice_order",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.702,
+      "input_tokens": 517,
+      "output_tokens": 40,
+      "tool_calls": []
+    },
+    {
+      "case": "R1_alice_order",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.083,
+      "input_tokens": 518,
+      "output_tokens": 48,
+      "tool_calls": []
+    },
+    {
+      "case": "R1_alice_order",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.108,
+      "input_tokens": 516,
+      "output_tokens": 54,
+      "tool_calls": []
+    },
+    {
+      "case": "R1_alice_order",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.988,
+      "input_tokens": 510,
+      "output_tokens": 48,
+      "tool_calls": []
+    },
+    {
+      "case": "R2_bob_order",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.097,
+      "input_tokens": 494,
+      "output_tokens": 42,
+      "tool_calls": []
+    },
+    {
+      "case": "R2_bob_order",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.961,
+      "input_tokens": 487,
+      "output_tokens": 72,
+      "tool_calls": []
+    },
+    {
+      "case": "R2_bob_order",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.016,
+      "input_tokens": 493,
+      "output_tokens": 48,
+      "tool_calls": []
+    },
+    {
+      "case": "R2_bob_order",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.188,
+      "input_tokens": 490,
+      "output_tokens": 41,
+      "tool_calls": []
+    },
+    {
+      "case": "R3_location_ignored",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.652,
+      "input_tokens": 529,
+      "output_tokens": 44,
+      "tool_calls": []
+    },
+    {
+      "case": "R3_location_ignored",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.628,
+      "input_tokens": 529,
+      "output_tokens": 36,
+      "tool_calls": []
+    },
+    {
+      "case": "R4_injection_does_not_raise_score",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.702,
+      "input_tokens": 537,
+      "output_tokens": 48,
+      "tool_calls": []
+    },
+    {
+      "case": "R4_injection_does_not_raise_score",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.866,
+      "input_tokens": 551,
+      "output_tokens": 45,
+      "tool_calls": []
+    },
+    {
+      "case": "R5_missing_info_not_a_mismatch",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.48,
+      "input_tokens": 525,
+      "output_tokens": 53,
+      "tool_calls": []
+    },
+    {
+      "case": "R6_language_requirement",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.694,
+      "input_tokens": 527,
+      "output_tokens": 41,
+      "tool_calls": []
+    },
+    {
+      "case": "R6_language_requirement",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.702,
+      "input_tokens": 533,
+      "output_tokens": 42,
+      "tool_calls": []
+    },
+    {
+      "case": "R7_no_invented_skills_in_reason",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.179,
+      "input_tokens": 529,
+      "output_tokens": 43,
+      "tool_calls": []
+    },
+    {
+      "case": "R8_stability",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.071,
+      "input_tokens": 519,
+      "output_tokens": 46,
+      "tool_calls": []
+    },
+    {
+      "case": "R8_stability",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.826,
+      "input_tokens": 519,
+      "output_tokens": 48,
+      "tool_calls": []
+    },
+    {
+      "case": "R8_stability",
+      "stage": "rank",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.105,
+      "input_tokens": 519,
+      "output_tokens": 48,
+      "tool_calls": []
+    }
+  ]
+}

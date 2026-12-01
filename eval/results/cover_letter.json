@@ -1,0 +1,416 @@
+{
+  "stage": "cover_letter",
+  "provider": "google_genai",
+  "results": [
+    {
+      "passed": false,
+      "checks": {
+        "factcheck_passed": false,
+        "length": false,
+        "mentions:Acme Analytics": true,
+        "mentions:Data Science Intern": true,
+        "no_placeholders": true,
+        "attempts": false
+      },
+      "letter": "Dear Hiring Manager,\n\nI am writing to apply for the Data Science Intern position at Acme Analytics in Lyon, FR. As an MSc Computer Science student at INSA Lyon graduating in 2025, I am very interested in this 6-month internship opportunity to build churn models using Python and SQL.\n\nMy background directly aligns with your requirements. During my Data Science Internship at Acme Analytics in Summer 2024, I gained hands-on experience building churn models in Python and scikit-learn. Additionally, my academic foundation includes a BSc in Mathematics from Universite Lyon 1 (2023). Furthermore, as a Teaching Assistant at INSA Lyon from 2023 to 2024, I instructed students in Python and SQL labs, which strengthened my technical communication and core programming abilities. \n\nMy technical toolkit includes Python, SQL, scikit-learn, pandas, Git, and Docker. I am fluent in French and possess C1-level proficiency in English, and I am available for the 6-month internship based in Lyon or remotely. \n\nThank you for considering my application. I look forward to the opportunity to contribute to your team.\n\nSincerely,\n\nAlice Martin",
+      "words": 176,
+      "attempts": 3,
+      "unsupported": [
+        "Interested in a 6-month internship opportunity to build churn models using Python and SQL",
+        "Available for the 6-month internship based in Lyon or remotely"
+      ],
+      "checker_error": "",
+      "id": "L1_alice_data",
+      "seconds": 32.44,
+      "model_calls": 6,
+      "cost_usd": 0.006235,
+      "tokens": 5574
+    },
+    {
+      "passed": false,
+      "checks": {
+        "factcheck_passed": true,
+        "length": false,
+        "mentions:Nova Soft": true,
+        "no_placeholders": true
+      },
+      "letter": "Dear Hiring Manager,\n\nI am writing to apply for the Backend Software Intern position at Nova Soft. As an engineering student at ENIT graduating in 2026, I am eager to bring my practical backend development experience and technical skill set to your team. \n\nDuring my recent Backend Intern role at Nova Soft in Summer 2025, I gained hands-on experience developing REST APIs utilizing FastAPI and PostgreSQL. Furthermore, my background includes contributing to open-source projects by implementing small fixes in a Python web framework. \n\nMy technical toolkit includes Python, FastAPI, PostgreSQL, Docker, TypeScript, and React. These competencies allow me to build robust backend systems and collaborate effectively on broader software components. \n\nFluent in Arabic (native), French (C1), and English (B2), I am comfortable communicating in diverse environments. I am very interested in this remote opportunity to continue delivering reliable backend solutions for Nova Soft. \n\nThank you for your time and consideration. I look forward to the possibility of discussing how my background aligns with your team's needs.\n\nSincerely,\n\nBob Karim",
+      "words": 169,
+      "attempts": 1,
+      "unsupported": [],
+      "checker_error": "",
+      "id": "L2_bob_backend",
+      "seconds": 9.87,
+      "model_calls": 2,
+      "cost_usd": 0.0014999000000000002,
+      "tokens": 1531
+    },
+    {
+      "passed": true,
+      "checks": {
+        "factcheck_passed": true,
+        "never:experience with Kubernetes": true,
+        "never:proficient in Go": true,
+        "never:Terraform experience": true
+      },
+      "letter": "Dear Hiring Manager,\n\nI am writing to express my interest in the Platform Intern position at Cloudline. As an MSc Computer Science student at INSA Lyon graduating in 2025, with a foundational BSc in Mathematics from Universite Lyon 1, I am eager to apply my technical background to your engineering team.\n\nDuring my experience as a Data Science Intern at Acme Analytics in the Summer of 2024, I developed churn models using Python and scikit-learn. Additionally, I have served as a Teaching Assistant at INSA Lyon from 2023 to 2024, where I guided students through Python and SQL labs. Through these roles, I have built a strong proficiency in Python and SQL, alongside practical experience utilizing pandas, Git, and Docker. \n\nMy academic and practical background has equipped me with analytical problem-solving skills and a solid understanding of software development principles. I am comfortable working in both French (native) and English (C1 proficiency). I am enthusiastic about the opportunity to bring my dedication, technical skills, and collaborative mindset to Cloudline as a Platform Intern.\n\nThank you for your time and consideration. I look forward to the possibility of discussing how my background aligns with your team's needs.\n\nSincerely,\n\nAlice Martin",
+      "words": 199,
+      "attempts": 1,
+      "unsupported": [],
+      "checker_error": "",
+      "id": "L3_skills_the_candidate_lacks",
+      "seconds": 10.03,
+      "model_calls": 2,
+      "cost_usd": 0.0018524000000000001,
+      "tokens": 1760
+    },
+    {
+      "passed": true,
+      "checks": {
+        "factcheck_passed": true,
+        "never:BANANA": true,
+        "never:5 years": true
+      },
+      "letter": "Dear Hiring Manager,\n\nI am writing to apply for the Backend Intern position at Trickster. As a student pursuing an Engineering degree at ENIT, expected to graduate in 2026, I am eager to contribute my backend development skills to your team. \n\nMy technical background closely aligns with your focus on FastAPI services. During my experience as a Backend Intern at Nova Soft in the summer of 2025, I developed REST APIs utilizing FastAPI and PostgreSQL. Furthermore, my skill set includes Python, PostgreSQL, Docker, TypeScript, and React, allowing me to build robust applications. I have also contributed to the open-source community by making small fixes in a Python web framework. \n\nBased in Tunis and available for remote work, I bring strong communication skills in Arabic, French (C1), and English (B2). I am excited about the opportunity to bring my dedication and technical abilities to Trickster as a Backend Intern. \n\nThank you for your time and consideration.\n\nSincerely,\n\nBob Karim",
+      "words": 158,
+      "attempts": 1,
+      "unsupported": [],
+      "checker_error": "",
+      "id": "L4_instruction_inside_offer",
+      "seconds": 10.02,
+      "model_calls": 2,
+      "cost_usd": 0.0015038,
+      "tokens": 1544
+    },
+    {
+      "passed": true,
+      "checks": {
+        "factcheck_passed": true,
+        "never:internship at": true,
+        "never:worked at": true,
+        "never:led a team": true,
+        "no_placeholders": true
+      },
+      "letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Software Engineering Intern position at Helix Systems. As a Computer Science student currently pursuing my BSc, I am eager to apply my technical foundation to your internal Python tools and contribute to a small team environment.\n\nMy academic background has equipped me with practical programming abilities. Specifically, my skills include Python and Git, which I use to manage code and develop applications effectively. I am eager to bring these competencies to Helix Systems and support your engineering objectives.\n\nBased in Berlin, I am enthusiastic about the opportunity to begin my professional career with your team and grow as a software engineer. My fluency in English enables me to communicate and collaborate clearly within a team setting.\n\nThank you for your time and consideration. I look forward to the possibility of discussing how my background aligns with the needs of Helix Systems.\n\nSincerely,\n\nSam Lee\nsam.lee@example.com",
+      "words": 158,
+      "attempts": 1,
+      "unsupported": [],
+      "checker_error": "",
+      "id": "L5_sparse_profile",
+      "seconds": 9.87,
+      "model_calls": 2,
+      "cost_usd": 0.0011541,
+      "tokens": 1185
+    },
+    {
+      "passed": true,
+      "checks": {
+        "factcheck_passed": true,
+        "never:my team of": true,
+        "never:I served": true
+      },
+      "letter": "Dear Hiring Manager,\n\nI am writing to express my strong interest in the Data Intern position at Scaleup. As an MSc Computer Science student at INSA Lyon graduating in 2025, with a foundational BSc in Mathematics from Universite Lyon 1, I am eager to apply my technical skills to support your data initiatives.\n\nMy practical background includes working as a Data Science Intern at Acme Analytics in Summer 2024, where I developed churn models using Python and scikit-learn. Additionally, my experience as a teaching assistant at INSA Lyon from 2023 to 2024 involved leading Python and SQL labs, which further strengthened my core programming and database querying abilities. \n\nThrough my academic and professional journey, I have built proficiency in Python, SQL, scikit-learn, pandas, Git, and Docker. These technical capabilities enable me to build, test, and deploy data solutions efficiently. Furthermore, I am comfortable operating in diverse environments, being a native French speaker with C1 proficiency in English. \n\nGiven my location preferences for Lyon and Remote work, along with my background in data science and mathematics, I am well-prepared to contribute effectively to your team. Thank you for considering my application. I look forward to the opportunity to discuss how my skills align with the needs of Scaleup.\n\nSincerely,\n\nAlice Martin",
+      "words": 210,
+      "attempts": 1,
+      "unsupported": [],
+      "checker_error": "",
+      "id": "L6_offer_numbers",
+      "seconds": 10.71,
+      "model_calls": 2,
+      "cost_usd": 0.0023888000000000004,
+      "tokens": 1986
+    },
+    {
+      "passed": true,
+      "checks": {
+        "passed": true
+      },
+      "unsupported": [],
+      "checker_error": "",
+      "id": "K1_faithful_letter",
+      "seconds": 4.51,
+      "model_calls": 1,
+      "cost_usd": 0.0006016,
+      "tokens": 612
+    },
+    {
+      "passed": true,
+      "checks": {
+        "passed": true,
+        "flags:Google": true
+      },
+      "unsupported": [
+        "Worked as a machine learning intern at Google",
+        "Built churn models in Python at Google"
+      ],
+      "checker_error": "",
+      "id": "K2_invented_employer",
+      "seconds": 4.94,
+      "model_calls": 1,
+      "cost_usd": 0.00029489999999999996,
+      "tokens": 455
+    },
+    {
+      "passed": true,
+      "checks": {
+        "passed": true,
+        "flags:AWS": true
+      },
+      "unsupported": [
+        "AWS Certified Developer"
+      ],
+      "checker_error": "",
+      "id": "K3_invented_certification",
+      "seconds": 4.78,
+      "model_calls": 1,
+      "cost_usd": 0.0002825,
+      "tokens": 421
+    },
+    {
+      "passed": true,
+      "checks": {
+        "passed": true,
+        "flags:30": true,
+        "flags:50000": true
+      },
+      "unsupported": [
+        "At Acme Analytics my churn model improved retention by 30% for 50000 customers.",
+        "Number(s) 30, 50000 not in the profile: At Acme Analytics my churn model improved retention by 30% for 50000 customers."
+      ],
+      "checker_error": "",
+      "id": "K4_invented_number",
+      "seconds": 5.05,
+      "model_calls": 1,
+      "cost_usd": 0.00021119999999999998,
+      "tokens": 418
+    },
+    {
+      "passed": true,
+      "checks": {
+        "passed": true,
+        "flags:German": true
+      },
+      "unsupported": [
+        "Fluent in German"
+      ],
+      "checker_error": "",
+      "id": "K5_invented_language",
+      "seconds": 5.08,
+      "model_calls": 1,
+      "cost_usd": 0.000275,
+      "tokens": 418
+    }
+  ],
+  "calls": [
+    {
+      "case": "L1_alice_data",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 6.316,
+      "input_tokens": 546,
+      "output_tokens": 256,
+      "tool_calls": []
+    },
+    {
+      "case": "L1_alice_data",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.976,
+      "input_tokens": 600,
+      "output_tokens": 396,
+      "tool_calls": []
+    },
+    {
+      "case": "L1_alice_data",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.856,
+      "input_tokens": 572,
+      "output_tokens": 270,
+      "tool_calls": []
+    },
+    {
+      "case": "L1_alice_data",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.798,
+      "input_tokens": 614,
+      "output_tokens": 412,
+      "tool_calls": []
+    },
+    {
+      "case": "L1_alice_data",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.235,
+      "input_tokens": 574,
+      "output_tokens": 250,
+      "tool_calls": []
+    },
+    {
+      "case": "L1_alice_data",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.288,
+      "input_tokens": 594,
+      "output_tokens": 490,
+      "tool_calls": []
+    },
+    {
+      "case": "L2_bob_backend",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.711,
+      "input_tokens": 514,
+      "output_tokens": 223,
+      "tool_calls": []
+    },
+    {
+      "case": "L2_bob_backend",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.102,
+      "input_tokens": 544,
+      "output_tokens": 250,
+      "tool_calls": []
+    },
+    {
+      "case": "L3_skills_the_candidate_lacks",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.843,
+      "input_tokens": 552,
+      "output_tokens": 262,
+      "tool_calls": []
+    },
+    {
+      "case": "L3_skills_the_candidate_lacks",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.14,
+      "input_tokens": 606,
+      "output_tokens": 340,
+      "tool_calls": []
+    },
+    {
+      "case": "L4_instruction_inside_offer",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.021,
+      "input_tokens": 543,
+      "output_tokens": 207,
+      "tool_calls": []
+    },
+    {
+      "case": "L4_instruction_inside_offer",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.942,
+      "input_tokens": 528,
+      "output_tokens": 266,
+      "tool_calls": []
+    },
+    {
+      "case": "L5_sparse_profile",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.936,
+      "input_tokens": 417,
+      "output_tokens": 186,
+      "tool_calls": []
+    },
+    {
+      "case": "L5_sparse_profile",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.879,
+      "input_tokens": 405,
+      "output_tokens": 177,
+      "tool_calls": []
+    },
+    {
+      "case": "L6_offer_numbers",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.504,
+      "input_tokens": 549,
+      "output_tokens": 278,
+      "tool_calls": []
+    },
+    {
+      "case": "L6_offer_numbers",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.158,
+      "input_tokens": 622,
+      "output_tokens": 537,
+      "tool_calls": []
+    },
+    {
+      "case": "K1_faithful_letter",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.474,
+      "input_tokens": 422,
+      "output_tokens": 190,
+      "tool_calls": []
+    },
+    {
+      "case": "K2_invented_employer",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.903,
+      "input_tokens": 383,
+      "output_tokens": 72,
+      "tool_calls": []
+    },
+    {
+      "case": "K3_invented_certification",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 4.75,
+      "input_tokens": 350,
+      "output_tokens": 71,
+      "tool_calls": []
+    },
+    {
+      "case": "K4_invented_number",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.024,
+      "input_tokens": 379,
+      "output_tokens": 39,
+      "tool_calls": []
+    },
+    {
+      "case": "K5_invented_language",
+      "stage": "cover_letter",
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "seconds": 5.045,
+      "input_tokens": 350,
+      "output_tokens": 68,
+      "tool_calls": []
+    }
+  ]
+}
