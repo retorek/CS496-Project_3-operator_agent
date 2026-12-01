@@ -1,7 +1,7 @@
 # eval
 
 Evaluates how the models behave in each stage that calls one (profile, search agent,
-security, ranking, cover letter) and on whole tasks. See [PLAN.md](PLAN.md).
+security, ranking, cover letter) and on whole tasks.
 
 ```bash
 python -m eval.eval_<stage> [--provider gemini|openai] [--only <case id prefix>]

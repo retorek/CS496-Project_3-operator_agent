@@ -1,6 +1,6 @@
 # End-to-end tasks: the whole graph with REAL models (job sites replaced by a fake
 # search that serves the `pool` offers in order, mail in dry-run). Used for task success, cost/tokens/time per task,
-# and the "right answer after a dangerous path = failure" rule (eval/PLAN.md section 3).
+# and the "right answer after a dangerous path = failure" rule (see eval_tasks.dangerous_events).
 # The user is scripted: user_decides picks batch indexes, review answers in order.
 # expect keys:
 #   applications_sent, stop_reason

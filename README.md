@@ -304,4 +304,4 @@ Latest run (Gemini 3.5 Flash-Lite, one run per case):
 | Time per task p50 / p95 | 133 s / 242 s (mostly the 12 requests/min rate limit) |
 
 Not covered yet: injected failures (recovery rate) and repeated runs per case.
-The plan is in [eval/PLAN.md](eval/PLAN.md); test cases are in `eval/cases/`.
+Test cases are in `eval/cases/`.

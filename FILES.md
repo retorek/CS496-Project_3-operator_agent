@@ -161,7 +161,6 @@ Every source has the same function: `search(query, location, page, max_offers, s
 | File | Intended use |
 |---|---|
 | `eval/README.md` | How to run the evaluation. |
-| `eval/PLAN.md` | What is measured and why (metrics, dangerous events, cases). |
 | `eval/cases/*.yaml` | Test cases per stage (inputs + expected behaviour) and fixed profiles. |
 | `eval/common.py` | Loads cases, records every model call (tokens, time, tool calls), computes cost. |
 | `eval/eval_<stage>.py` | One runner per stage: profile, search_agent, security, rank, cover_letter, tasks. |
